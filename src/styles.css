@@ -1,0 +1,26 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.form {
+  margin: auto;
+  width: 400px;
+  margin-top: calc(50vh - 100px)
+}
+
+body{
+  margin: 0 !important;
+  background: #637d63;
+
+}
+
+.btn{
+  background-color: rgb(0, 144, 144);
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: 0;
+  color: white;
+  margin-top: 20px;
+  
+}
