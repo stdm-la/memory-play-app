@@ -13,7 +13,9 @@ const readFileContent = () => {
 };
 
 const writeFile = (data) => {
-	return fs.writeFileSync(path.resolve("D:/", "info.txt"), data, {
+	const filePath = "C:/Users/Public/Documents";
+
+	return fs.writeFileSync(path.resolve(filePath, "info.txt"), data, {
 		flag: "a+",
 	});
 };
